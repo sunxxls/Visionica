@@ -4,7 +4,7 @@
 
 ### Control de asistencia inteligente con reconocimiento facial
 
-[![Descargar APK](https://img.shields.io/badge/⬇_Descargar_APK-v3.0-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sunxxls/Visionica/releases/download/v3.0/visionicav3.apk)
+[![Descargar APK](https://img.shields.io/badge/⬇_Descargar_APK-v3.1.0-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sunxxls/Visionica/releases/download/v3.1.0/visionica.apk)
 [![Ver releases](https://img.shields.io/badge/📦_Ver_versiones-Releases-blue?style=for-the-badge)](https://github.com/cookys97/Visionica/releases)
 
 </div>
@@ -64,4 +64,4 @@ Visionica fue desarrollada como proyecto de grado en la **Carrera de Sistemas In
 
 ## 👤 Autor
 
-Hecho por [cookys97](https://github.com/cookys97)
+Hecho por Aracely Edith Alanoca Limachi
